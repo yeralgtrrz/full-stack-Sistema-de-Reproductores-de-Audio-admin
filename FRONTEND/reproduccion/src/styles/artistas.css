@@ -1,0 +1,39 @@
+/* ====== LAYOUT GENERAL ====== */
+.pg-artistas {
+  display: grid;
+  grid-template-areas: "menu content";
+  grid-template-columns: 1fr 6fr;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ====== MENÚ LATERAL ====== */
+.menu-container {
+  grid-area: menu;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 4px 0 20px rgba(0, 0, 0, 0.4);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+/* ====== CONTENIDO PRINCIPAL ====== */
+.container-body-artistas {
+  grid-area: content;
+  background-image: url(../assets/descarga0.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2rem;
+  color: #fff;
+  text-align: center;
+}

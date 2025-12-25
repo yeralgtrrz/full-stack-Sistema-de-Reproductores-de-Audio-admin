@@ -1,0 +1,89 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  background-image: url(../assets/login_fondo.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  font-family: 'Arial', sans-serif;
+}
+
+.login-container form {
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  width: 33vw;
+  max-width: 350px;
+  min-width: 280px;
+  text-align: center;
+  backdrop-filter: blur(15px);
+}
+
+.login-container h1 {
+  margin-bottom: 25px;
+  color: #000000;
+  font-size: 4vh;
+  min-font-size: 22px;
+  max-font-size: 32px;
+}
+
+.input-box {
+  position: relative;
+  margin-bottom: 15px;
+  transform: translateX(-15px);
+  
+}
+
+.input-box input {
+  width: 80%;
+  padding: 10px 35px 10px 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.input-box .icon {
+  padding: 5px;
+  position: absolute;
+  top: 20%;
+  color: #aaa;
+  font-size: 16px;
+  color: #333;
+}
+
+.remenber_forgot {
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  
+}
+
+.btn {
+  width: 90%;
+  padding: 10px;
+  background-color: #2d2d4f;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #0a7c7e;
+}
+.btn-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 1%;
+}
+
+.btn-group .btn {
+  width: 100%;
+}

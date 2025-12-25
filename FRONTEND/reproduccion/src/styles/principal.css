@@ -1,0 +1,29 @@
+/* Principal.css */
+.principal-container {
+  display: grid;
+  grid-template-areas: 
+    "menu content";      
+  grid-template-columns: 1fr 6fr;
+  grid-template-rows: 100vh;
+  height: 100vh;
+  margin: 0px;
+  padding: 0px;
+}
+
+.menu-container {
+  grid-area: menu;        
+  background-color: #1e1e2f;
+
+}
+
+.container-body {
+  grid-area: content;     /* asigna al área 'content' */
+  background-image: url(../assets/descarga2.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+}
+.body-content {
+  border-radius: 10px;
+}

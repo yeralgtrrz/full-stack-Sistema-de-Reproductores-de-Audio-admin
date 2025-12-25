@@ -1,0 +1,156 @@
+/* ====== RESET GENERAL ====== */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* ====== LAYOUT GENERAL ====== */
+.page-ajustes {
+  display: grid;
+  grid-template-areas: "menu content";
+  grid-template-columns: 1fr 6fr;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ====== MENÚ LATERAL ====== */
+.menu-container {
+  grid-area: menu;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 4px 0 20px rgba(0, 0, 0, 0.4);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+/* ====== CONTENIDO PRINCIPAL ====== */
+.container-body-ajustes {
+  grid-area: content;
+  background-image: url(../assets/descarga.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column; /* 📌 Cambiado a columna */
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  padding: 2rem;
+}
+
+.body-content-formulario {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  height: 100%;
+}
+
+.container-body-ajustes form {
+  background: rgba(0,0,0,0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 2.5rem 2rem;
+  border-radius: 1.2rem;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+  width: 400px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ====== TÍTULOS ====== */
+.container-body-ajustes form h1 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 0.5rem;
+}
+
+/* ====== INPUTS ====== */
+.container-body-ajustes form input {
+  padding: 0.9rem 1rem;
+  margin-bottom: 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.container-body-ajustes form input::placeholder {
+  color: #ddd;
+}
+
+.container-body-ajustes form input:focus {
+  background: rgba(255, 255, 255, 0.25);
+  transform: scale(1.02);
+}
+
+/* ====== FILA DE INPUTS ====== */
+.input-row {
+  display: flex;
+  gap: 1rem;
+}
+
+.input-row input {
+  flex: 1;
+}
+
+/* ====== BOTONES ====== */
+.container-body-ajustes form button {
+  margin-top: 0.5rem;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 0.5rem;
+  background: linear-gradient(90deg, #4e9cff, #367bff);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.container-body-ajustes form button:hover {
+  background: linear-gradient(90deg, #5eaaff, #4c8eff);
+  transform: translateY(-2px);
+}
+
+/* ====== BOTÓN ELIMINAR ====== */
+.boton-eliminar {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.boton-eliminar button {
+  margin-top: 1rem;
+  padding: 0.9rem 2rem;
+  border: none;
+  border-radius: 0.5rem;
+  background: linear-gradient(90deg, #ff4e4e, #ff2e2e);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.boton-eliminar button:hover {
+  background: linear-gradient(90deg, #ff6363, #ff3f3f);
+  transform: translateY(-2px);
+}

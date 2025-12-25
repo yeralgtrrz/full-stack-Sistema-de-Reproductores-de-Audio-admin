@@ -1,0 +1,139 @@
+/* Fondo general del contenedor */
+.registro-us_per-container {
+  height: 100vh;
+  width: 100%;
+  background-image: url('../assets/descarga0.jpg');
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+}
+
+.persona-form {
+  background-color: rgba(0, 0, 0, 0.1); /* transparencia */
+  backdrop-filter: blur(10px); /* borroso */
+  -webkit-backdrop-filter: blur(10px); /* compatibilidad Safari */
+  padding: 2rem 3rem;
+  border-radius: 1rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 0 30px 10px rgba(0, 0, 0, 0.5);
+}
+
+.persona-form h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+}
+
+/* Inputs */
+.persona-form input {
+  padding: 0.8rem 1rem;
+  margin-bottom: 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition: background 0.3s, transform 0.3s;
+}
+
+/* Efecto hover en inputs */
+.persona-form input:focus {
+  background-color: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+/* Botón */
+.persona-form button {
+  padding: 0.8rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: #ffffff33;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+/* Hover botón */
+.persona-form button:hover {
+  background-color: #ffffff55;
+  transform: translateY(-2px);
+}
+
+/* FORMULARIO DE USUARIO (Mismo estilo que persona) */
+.usuario-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.usuario-form {
+  background-color: rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 2rem 3rem;
+  border-radius: 1rem;
+  box-shadow: 0 0 30px 10px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.usuario-form h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+}
+
+
+.usuario-form input {
+  padding: 0.8rem 1rem;
+  margin-bottom: 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.usuario-form input:focus {
+  background-color: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+.usuario-form button {
+  padding: 0.8rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: #ffffff33;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.usuario-form button:hover {
+  background-color: #ffffff55;
+  transform: translateY(-2px);
+}
+
+.input-row input { 
+  min-width: 48%;    
+  box-sizing: border-box;
+}
